@@ -1,11 +1,15 @@
 ### USER STORIES:
 1. As a player I would like to select the game mode before I start my game of battleship. (Thomas Noelcke)
--The user will be asked to select a game mode before the game begins.
--The user will not be allowed to start game play with out selecting the version of the game mode they wish to choose.
+* The user will be asked to select a game mode before the game begins.
+* The user will not be allowed to start game play with out selecting the version of the game mode they wish to choose.
 
 2. As a user I would like the computer ships to be more challenging to hit in hard mode, to keep game play more interesting. (already Complete) (User Story by Thomas Noelcke)
--The computer will randomly place ships.
--Ships will not be allowed to overlap.
--Ships must be in bounds.
+* The computer will randomly place ships.
+* Ships will not be allowed to overlap.
+* Ships must be in bounds.
 
-
+3. As a player, I would like the AI to have some logic when firing, to simulate a real player and make the game more challenging. (User Story by Daniel Schroeder).
+* When the AI has a hit, search adjacent points for another hit
+* AI will continue to fire in that direction until it misses.
+* If it misses, but has not sunk the ship... it returns to the first hit and switches directions.
+* If it runs of the board, but has not sunk the ship yet, it returns to first hit and switches directions.
