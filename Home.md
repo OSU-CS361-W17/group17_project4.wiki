@@ -19,5 +19,6 @@
 * The AI should not be intelligent enough to try to hit the rest of my ship if it finds a hit, it will just continue its pattern.
 * The AI should eventually be able to win with this predetermined pattern, if I don't win first.
 
-## 5.
-*
+## 5. As a new player, I would like there to be an easy mode where all ships are placed in the same location so that I can learn how to play without added difficulty to the game.
+* Each computer ship should be placed in exactly the same place for every instance of the game.
+* This easy place ship feature should be implemented when the user selects "easy" on the front-end.
