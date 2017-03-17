@@ -17,4 +17,4 @@
 ## 4. As a player, I would like the AI to have an easy difficulty, so that I can have an easier game mode to play. (User Story by Samuel Bonner)
 * The AI should fire in a predetermined pattern, such as at every other square.
 * The AI should not be intelligent enough to try to hit the rest of my ship if it finds a hit, it will just continue its pattern.
-* The AI should eventually be able to win with this predetermined pattern.
+* The AI should eventually be able to win with this predetermined pattern, if I don't win first.
