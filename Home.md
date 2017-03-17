@@ -13,3 +13,8 @@
 * AI will continue to fire in that direction until it misses.
 * If it misses, but has not sunk the ship... it returns to the first hit and switches directions.
 * If it runs of the board, but has not sunk the ship yet, it returns to first hit and switches directions.
+
+## 4. As a player, I would like the AI to have an easy difficulty, so that I can have an easier game mode to play. (User Story by Samuel Bonner)
+* The AI should fire in a predetermined pattern, such as at every other square.
+* The AI should not be intelligent enough to try to hit the rest of my ship if it finds a hit, it will just continue its pattern.
+* The AI should eventually be able to win with this predetermined pattern.
