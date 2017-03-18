@@ -22,3 +22,4 @@
 ## 5. As a new player, I would like there to be an easy mode where all ships are placed in the same location so that I can learn how to play without added difficulty to the game (User Story by Garrett Haley).
 * Each computer ship should be placed in exactly the same place for every instance of the game.
 * This easy place ship feature should be implemented when the user selects "easy" on the front-end.
+![](https://github.com/GarrettHaley/group17_project4/blob/master/Capture.PNG)
